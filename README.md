@@ -90,18 +90,4 @@ Notes:
 - If port 5173 is already in use, Vite may select the next available port (e.g. 5174). Start both servers as above and open the frontend URL shown by Vite.
 - For production, set `VITE_API_BASE_URL` to your backend URL (e.g. `https://api.example.com`).
 
-## Team
-
-Backend Lead:
-- Chandan
-
-Frontend Lead:
-- Pallavi
-
-Database Lead:
-- Sandeep
-
-Dashboard and Analytics Lead:
-- Sabarmathi
-
 
